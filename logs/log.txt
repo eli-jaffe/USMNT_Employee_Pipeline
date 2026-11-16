@@ -10505,3 +10505,30 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.15.2/x64/lib/python3.15/typing.py", line 3947, in __getattr__
     raise AttributeError(f"module {__name__!r} has no attribute {attr!r}")
 AttributeError: module 'typing' has no attribute 'no_type_check_decorator'
+Traceback (most recent call last):
+  File "/home/runner/work/USMNT_Employee_Pipeline/USMNT_Employee_Pipeline/update_pipeline.py", line 4, in <module>
+    from soccer_players import get_us_players, save_players_to_db
+  File "/home/runner/work/USMNT_Employee_Pipeline/USMNT_Employee_Pipeline/soccer_players.py", line 2, in <module>
+    from bs4 import BeautifulSoup
+  File "/opt/hostedtoolcache/Python/3.15.2/x64/lib/python3.15/site-packages/bs4/__init__.py", line 65, in <module>
+    from .builder import (
+    ...<2 lines>...
+    )
+  File "/opt/hostedtoolcache/Python/3.15.2/x64/lib/python3.15/site-packages/bs4/builder/__init__.py", line 24, in <module>
+    from bs4.element import (
+    ...<10 lines>...
+    )
+  File "/opt/hostedtoolcache/Python/3.15.2/x64/lib/python3.15/site-packages/bs4/element.py", line 9, in <module>
+    from bs4.css import CSS
+  File "/opt/hostedtoolcache/Python/3.15.2/x64/lib/python3.15/site-packages/bs4/css.py", line 27, in <module>
+    from bs4._typing import _NamespaceMapping
+  File "/opt/hostedtoolcache/Python/3.15.2/x64/lib/python3.15/site-packages/bs4/_typing.py", line 16, in <module>
+    from typing_extensions import (
+    ...<3 lines>...
+    )
+  File "/opt/hostedtoolcache/Python/3.15.2/x64/lib/python3.15/site-packages/typing_extensions.py", line 4584, in <module>
+    no_type_check_decorator = typing.no_type_check_decorator
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.15.2/x64/lib/python3.15/typing.py", line 3947, in __getattr__
+    raise AttributeError(f"module {__name__!r} has no attribute {attr!r}")
+AttributeError: module 'typing' has no attribute 'no_type_check_decorator'
